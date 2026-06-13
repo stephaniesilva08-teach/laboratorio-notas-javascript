@@ -25,21 +25,24 @@
     <h3>Notas del estudiante:</h3>
     <div class="campo">
         <label>Nota 1</label>
-        <input class="nota" type="text">
+        <input class="nota1" type="text" min="0" max="5" step="0.1" >
     </div>
     <br>
     <div class="campo">
         <label>Nota 2</label>
-        <input class="nota" type="text">
+        <input class="nota2" type="text" min="0" max="5" step="0.1">
     </div>
     <br>
     <div class="campo">
         <label>Nota 3 </label>
-        <input class="nota" type="text">
+        <input class="nota3" type="text" min="0" max="5" step="0.1">
     </div>
     <br>
-    <button id="boton-evluacion">EVALUAR</button>
-    <p id="resultado"></p>
+    <button id="btn-evaluar" class="boton-evluacion">EVALUAR</button>
+    <div>
+        <p class="eyebrow">RESULTADO EN PANTALLA:</p>
+        <p id="resultado" class="dialogo-rpg">* Esperando datos...</p>
+    </div>
     </div>
 </body>
 </html>
