@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio</title>
+    <script src="/js/main.js" defer></script>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+    <h1>Sistema de evaluacion de estudiantes</h1>
+    <h2> Bienvenido, siga las siguientes Instrucciones:</h2>
+    <ul type="square">
+        <li>Ingresa el nombre del estudiante y su nota (entre 0.0 y 5.0).</li>
+        <li>Luego haz clic en "Evaluar" para conocer el resultado de su desempeño académico. </li>
+        <li>El sistema indicará si el estudiante fue Excelente, Aprobado o Reprobado. </li>
+        <li>Si algún dato es incorrecto o está vacío, se mostrará una advertencia.</li>
+    </ul>
+    <h3>Nombre del estudiante :</h3>
+    <div class="campo">
+        <input class="nombre" type="text">
+    </div>
+    <br>
+    <h3>Notas del estudiante:</h3>
+    <div class="campo">
+        <label>Nota 1</label>
+        <input class="nota" type="text">
+    </div>
+    <br>
+    <div class="campo">
+        <label>Nota 2</label>
+        <input class="nota" type="text">
+    </div>
+    <br>
+    <div class="campo">
+        <label>Nota 3 </label>
+        <input class="nota" type="text">
+    </div>
+    <br>
+    <button id="boton-evluacion">EVALUAR</button>
+    <p id="resultado"></p>
+    </div>
+</body>
+</html>
